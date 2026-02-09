@@ -10,7 +10,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@langchain/core": "^0.3.66",
+    "@langchain/core": "^1.1.19",
     "@langchain/langgraph": "^0.4.2",
     "@langchain/openai": "^0.6.3",
     "@langchain/tavily": "^0.1.4",
