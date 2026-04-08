@@ -26,7 +26,7 @@ pyasn1_modules==0.4.0
 pycparser==2.22
 pydantic==2.8.2
 pydantic_core==2.20.1
-pyOpenSSL==24.2.1
+pyOpenSSL==26.0.0
 redis==5.0.8
 service-identity==24.1.0
 smmap==5.0.1
